@@ -1,8 +1,5 @@
 Welcome to the fsrtools wiki!
 
-
-![](https://github.com/FIshikawa/fsrtools/workflows/Python%20package/badge.svg)
-
 # fsrtools
 
 "fsrtools" is management tools made by F.Ishikawa
