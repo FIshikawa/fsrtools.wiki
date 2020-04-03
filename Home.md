@@ -1,7 +1,5 @@
 Welcome to the fsrtools wiki!
 
-# fsrtools
-
 "fsrtools" is management tools made by F.Ishikawa
 
 ## Console tools
