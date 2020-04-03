@@ -1,4 +1,4 @@
-## Tutorial 
+# Getting start 
 ## fsrsimulate
 In three steps, you can execute your programs with this manager.
 
@@ -89,7 +89,7 @@ However, you cannot see any files in the directories.
 The reason is that the executed program, `hello_world.py`, does not create any files for result
 but only perform standard output.
 
-### Advanced : manage programs that create output files. 
+### A bit advanced case : manage programs that create output files. 
 In usual cases, it is necessary to make a lot of result files.
 An example, `create_data.py`, is in the tutorial directory.
 You register the program as the follwoing.
