@@ -1,4 +1,3 @@
-## Installation
 It is recommended to use virtualenv and install this package into the environment.
 
 ```bash
